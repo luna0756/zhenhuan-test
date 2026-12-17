@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>测一测你是《甄嬛传》里的谁｜48题宫廷生存与人格深度评估</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="palace-shell">
+    <!-- Top Seal Header -->
+    <header class="topbar">
+      <div class="seal-brand">
+        <span class="seal-stamp">宫闱录</span>
+        <span class="brand-name">栖心研究所 · 东方人格图谱</span>
+      </div>
+      <div class="top-status" id="topMeta">共 48 题</div>
+    </header>
+
+    <!-- VIEW 1: LANDING -->
+    <section id="viewLanding" class="view active">
+      <div class="kicker-line">PALACE SURVIVAL ARCHETYPE · 16型本命判词</div>
+      <h1 class="hero-title">
+        测一测你是<br />
+        <span class="crimson-hl">《甄嬛传》里的谁？</span>
+      </h1>
+      <p class="hero-lead">
+        紫禁城是一座浓缩的人性职场与情场。通过<strong>锋芒显隐、情义权重、执棋破局、心力韧度</strong>四大心理学维度，推演你的本命宫廷原型与生存结局。
+      </p>
+
+      <!-- Scroll Preview Card -->
+      <div class="scroll-card">
+        <div class="scroll-head">
+          <span>内务府档案 · 四维命盘推演</span>
+          <span class="gold-pill">16 位经典角色</span>
+        </div>
+        <div class="role-tags-cloud">
+          <span class="r-tag hot">钮祜禄·甄嬛</span>
+          <span class="r-tag">端妃·齐月宾</span>
+          <span class="r-tag hot">叶澜依（拽妃）</span>
+          <span class="r-tag">沈眉庄</span>
+          <span class="r-tag hot">华妃·年世兰</span>
+          <span class="r-tag">安陵容</span>
+          <span class="r-tag">欣吧唧</span>
+          <span class="r-tag">敬妃</span>
+          <span class="r-tag">皇后·宜修</span>
+        </div>
+        <div class="dim-4-mini">
+          <div><span>锋芒</span> 明艳 / 藏拙</div>
+          <div><span>情义</span> 至情 / 清醒</div>
+          <div><span>破局</span> 执棋 / 自保</div>
+          <div><span>心力</span> 涅槃 / 琉璃</div>
+        </div>
+      </div>
+
+      <!-- Deliverables -->
+      <div class="deliver-box">
+        <div class="deliver-head">📜 呈递报告包含 4 卷深度批注：</div>
+        <ul class="deliver-list">
+          <li>
+            <span class="num-seal">壹</span>
+            <div>
+              <strong>本命角色判词 & 后宫存活集数推演</strong>
+              <p>揭晓你的晋升位分路线、宫廷生存胜率与灵魂台词</p>
+            </div>
+          </li>
+          <li>
+            <span class="num-seal">贰</span>
+            <div>
+              <strong>四维宫廷人格雷达命盘</strong>
+              <p>精准量化你的城府隐忍度、破局手腕与情绪软肋</p>
+            </div>
+          </li>
+          <li>
+            <span class="num-seal">叁</span>
+            <div>
+              <strong>现代职场段位 & 亲密关系映射</strong>
+              <p>拆解你在现实职场博弈与感情里的真实底牌</p>
+            </div>
+          </li>
+          <li>
+            <span class="num-seal">肆</span>
+            <div>
+              <strong>3条防暗算护身锦囊</strong>
+              <p>针对你性格命门的现实避坑与进阶破局良策</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="cta-area">
+        <button id="btnStartQuiz" class="btn-imperial">
+          <span>翻牌入宫 · 开始测试（48题）</span>
+          <span>→</span>
+        </button>
+        <div class="cta-sub">
+          <span>约 5 分钟完成 · 凭第一直觉落子</span>
+          <button id="btnPreUnlock" class="link-crimson">已有通关密令？点此输入</button>
+        </div>
+      </div>
+
+      <footer class="palace-foot">
+        原创性格与人际博弈趣味测评 · 仅供自我探索与文化娱乐参考
+      </footer>
+    </section>
+
+    <!-- VIEW 2: QUIZ -->
+    <section id="viewQuiz" class="view">
+      <div class="progress-head">
+        <div class="p-row">
+          <span id="quizDimLabel" class="dim-badge">卷一 · 锋芒显隐度</span>
+          <span class="q-count"><strong id="qCurrent">1</strong> / <span id="qTotal">48</span></span>
+        </div>
+        <div class="p-track">
+          <div id="progressBar" class="p-fill" style="width: 2%;"></div>
+        </div>
+      </div>
+
+      <div class="q-card">
+        <div class="q-index" id="qIndexText">第一题</div>
+        <h2 class="q-title" id="qText">加载中...</h2>
+
+        <div class="opts-list" id="optionsStack">
+          <button class="opt-item" data-val="5">
+            <span class="opt-dot">甲</span>
+            <span>极度契合我的本性</span>
+          </button>
+          <button class="opt-item" data-val="4">
+            <span class="opt-dot">乙</span>
+            <span>比较符合</span>
+          </button>
+          <button class="opt-item" data-val="3">
+            <span class="opt-dot">丙</span>
+            <span>视情势而定 / 居中</span>
+          </button>
+          <button class="opt-item" data-val="2">
+            <span class="opt-dot">丁</span>
+            <span>不太符合</span>
+          </button>
+          <button class="opt-item" data-val="1">
+            <span class="opt-dot">戊</span>
+            <span>绝非我的作风</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="quiz-bottom">
+        <button id="btnPrevQ" class="btn-outline" disabled>← 上一题</button>
+        <span class="quiz-hint">遵循真实本心，勿按剧情套选</span>
+      </div>
+    </section>
+
+    <!-- VIEW 3: ANALYZING -->
+    <section id="viewAnalyzing" class="view">
+      <div class="loading-palace">
+        <div class="imperial-spinner"></div>
+        <h3>敬事房正在核验四维命盘...</h3>
+        <p id="analyzingStep">推演锋芒显隐与执棋破局系数</p>
+      </div>
+    </section>
+
+    <!-- VIEW 4: REPORT -->
+    <section id="viewReport" class="view">
+      <div class="decree-paper" id="reportPaper">
+        <div class="decree-top">
+          <span>PALACE PERSONALITY ARCHIVE</span>
+          <span id="reportDate">2026.12.17</span>
+        </div>
+
+        <!-- Character Hero -->
+        <div class="char-hero">
+          <div class="char-meta-row">
+            <span class="char-code" id="resCode">BRSI</span>
+            <span class="lock-pill" id="lockStatusBadge">待启封密卷</span>
+          </div>
+          <div class="char-kicker">你的本命宫廷原型是</div>
+          <h1 class="char-name" id="resName">钮祜禄·甄嬛</h1>
+          <div class="char-quote" id="resQuote"></div>
+
+          <!-- Survival & Rank Telemetry -->
+          <div class="survival-box">
+            <div class="sv-row">
+              <span class="sv-label">👑 晋升位分路线</span>
+              <strong class="sv-val" id="resRank"></strong>
+            </div>
+            <div class="sv-divider"></div>
+            <div class="sv-row">
+              <span class="sv-label">🎬 后宫生存战绩</span>
+              <strong class="sv-val crimson" id="resSurvival"></strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Block 1: 4D Radar (Visible teaser) -->
+        <div class="rep-section">
+          <div class="sec-title-row">
+            <span class="sec-seal">壹</span>
+            <h3>四维宫廷人格命盘</h3>
+          </div>
+          <div class="radar-wrap">
+            <svg id="radarSvg" viewBox="0 0 320 240" class="radar-svg"></svg>
+          </div>
+          <div class="dim-bars" id="dimBarsContainer"></div>
+        </div>
+
+        <!-- Block 2: Core Summary (Visible teaser) -->
+        <div class="rep-section">
+          <div class="sec-title-row">
+            <span class="sec-seal">贰</span>
+            <h3>本命性格底色判词</h3>
+          </div>
+          <p class="rep-prose" id="resSummary"></p>
+        </div>
+
+        <!-- LOCKED DEEP CONTENT -->
+        <div class="deep-gate-wrapper" id="deepReportWrapper">
+          <div class="deep-inner" id="deepContent">
+            <div class="rep-section">
+              <div class="sec-title-row">
+                <span class="sec-seal">叁</span>
+                <h3>深宫博弈手腕与隐性软肋</h3>
+              </div>
+              <p class="rep-prose" id="resPalace"></p>
+            </div>
+
+            <div class="rep-section">
+              <div class="sec-title-row">
+                <span class="sec-seal">肆</span>
+                <h3>现代职场段位 & 亲密关系映射</h3>
+              </div>
+              <div class="modern-cards">
+                <div class="m-card">
+                  <div class="m-head">💼 现实职场博弈画像</div>
+                  <p id="resWork"></p>
+                </div>
+                <div class="m-card">
+                  <div class="m-head">❤️ 婚恋与亲密关系底牌</div>
+                  <p id="resLove"></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="rep-section">
+              <div class="sec-title-row">
+                <span class="sec-seal">伍</span>
+                <h3>专属防暗算护身锦囊（破局三策）</h3>
+              </div>
+              <div id="resAdvice" class="advice-stack"></div>
+            </div>
+          </div>
+
+          <!-- PAYWALL OVERLAY -->
+          <div class="paywall-decree" id="paywallCard">
+            <div class="pw-tag">🔒 内务府密卷（约 2,800 字深度批注）已生成</div>
+            <h4>启封你的专属《宫廷与现代生存全解》</h4>
+            <p class="pw-desc">
+              解锁查看：<strong>深宫博弈命门拆解 + 现代职场破局段位 + 亲密关系底牌 + 3条防小人护身锦囊</strong>。
+            </p>
+            <div class="pw-form">
+              <input
+                type="text"
+                id="codeInput"
+                class="pw-input"
+                placeholder="请输入通关密令 / 激活码"
+                autocomplete="off"
+              />
+              <button id="btnUnlockReport" class="btn-unlock-imperial">立即启封完整密卷</button>
+            </div>
+            <div id="codeError" class="pw-error"></div>
+            <div class="pw-guide">
+              <strong>如何获取通关密令？</strong>
+              <p id="buyGuideText">返回小红书笔记左下角【个人售卖卡片】拍下后，系统自动秒发通关密令（一次启封，永久有效）。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="decree-footer">
+          <span>栖心能量研究所 · ZHZ-48 东方人格档案</span>
+          <span>长按截图或导出PDF珍藏</span>
+        </div>
+      </div>
+
+      <div class="rep-actions" id="reportActions" style="display: none;">
+        <button id="btnPrintReport" class="btn-imperial">保存 / 导出完整 PDF 密卷</button>
+        <button id="btnRetake" class="btn-outline-full">重新入宫测试</button>
+      </div>
+    </section>
+
+    <!-- PRE-UNLOCK MODAL -->
+    <div id="preUnlockModal" class="modal-mask" style="display: none;">
+      <div class="modal-box">
+        <div class="modal-top">
+          <h4>核验通关密令</h4>
+          <button id="btnCloseModal" class="modal-close">✕</button>
+        </div>
+        <p class="modal-tip">核验通过后，答完 48 题将直接呈递完整无遮挡深度密卷。</p>
+        <input type="text" id="modalCodeInput" class="pw-input" placeholder="输入通关密令（不区分大小写）" />
+        <div id="modalCodeMsg" class="pw-error"></div>
+        <button id="btnModalVerify" class="btn-imperial" style="margin-top: 10px;">确认核验并开始答题</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
